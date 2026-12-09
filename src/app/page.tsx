@@ -263,6 +263,22 @@ export default function Page() {
                     <ArrowUpRight size={16} />
                   </a>
                 )}
+                {item.links && (
+                  <div className="flex flex-wrap gap-x-6 gap-y-2">
+                    {item.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-2 text-sm font-semibold text-[#1a1a1a] hover:text-[#2d2d2d]"
+                      >
+                        {link.label}
+                        <ArrowUpRight size={16} />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
           </div>
