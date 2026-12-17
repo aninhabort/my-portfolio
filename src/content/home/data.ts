@@ -49,6 +49,7 @@ export interface BuildingItem {
   category: string;
   tags: string[];
   href?: string;
+  links?: { label: string; href: string }[];
 }
 
 const SKILLS = [
@@ -202,6 +203,21 @@ export const HOW_I_CAN_HELP: ServiceItem[] = [
 ];
 
 export const CURRENTLY_BUILDING: BuildingItem[] = [
+  {
+    name: "Cozy Focus: Pomodoro Timer",
+    description:
+      "A calm Pomodoro timer with a simple task list, cozy ambient sounds, and focus rooms to work alongside friends. Now live on the App Store for iPhone and iPad, and on the web.",
+    status: "Active",
+    category: "iOS & Web App",
+    tags: ["iOS", "Web App", "Firebase"],
+    links: [
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/br/app/cozy-focus-pomodoro-timer/id6842596691?l=en-GB",
+      },
+      { label: "Web App", href: "https://cozyfocustimer.web.app/" },
+    ],
+  },
   {
     name: "ARC Journal",
     description:
